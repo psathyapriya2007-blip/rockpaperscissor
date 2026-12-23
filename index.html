@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rock Paper Scissors 🎮</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🎮 Rock Paper Scissors ✂️</h1>
+        <p class="subtitle">Let's Play & Have Fun! 🎉</p>
+
+        <input type="text" id="userChoice"
+        placeholder="✏️ Enter rock, paper or scissor">
+
+        <button onclick="playGame()">🚀 Play</button>
+
+        <p id="error"></p>
+
+        <div class="result-box">
+            <h3>🤖 Computer Choice</h3>
+            <p id="computer">Waiting for your move...</p>
+
+            <h2 id="result">🏆 Result appears here</h2>
+        </div>
+
+        <div class="score-box">
+            <h3>⭐ Score Board ⭐</h3>
+            <p>👤 User: <span id="userScore">0</span></p>
+            <p>🤖 Computer: <span id="computerScore">0</span></p>
+        </div>
+
+        <button class="reset" onclick="resetGame()">
+            🔄 Reset Game
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
